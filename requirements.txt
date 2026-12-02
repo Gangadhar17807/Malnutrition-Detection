@@ -1,0 +1,13 @@
+streamlit
+opencv-python
+numpy
+torch
+torchvision
+scipy
+tqdm
+mediapipe
+huggingface_hub
+ultralytics==8.1.0
+timm==0.8.13.dev0
+yt-dlp
+lapx>=0.5.2
